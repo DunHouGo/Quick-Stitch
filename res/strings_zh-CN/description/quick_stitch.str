@@ -1,0 +1,17 @@
+STRINGTABLE quick_stitch
+{
+    quick_stitch "Quick Stitch";
+
+    QUICK_STITCH_SOURCE     "\u5bf9\u8c61";
+    QUICK_STITCH_STEP       "\u6b65\u5e45";
+    QUICK_STITCH_COUNT      "\u6570\u91cf";
+    QUICK_STITCH_WIDTH      "\u5bbd\u5ea6";
+    QUICK_STITCH_HEIGHT     "\u9ad8\u5ea6";
+    QUICK_STITCH_THICKNESS  "\u539a\u5ea6";
+    QUICK_STITCH_OFFSET     "\u504f\u79fb";
+    QUICK_STITCH_SHAPE      "\u5f62\u72b6";
+    QUICK_STITCH_BUTTON     "\u751f\u6210\u7f1d\u7ebf";
+    QUICK_STITCH_ROTATION_H "H\u8f74\u65cb\u8f6c";
+    QUICK_STITCH_ROTATION_P "P\u8f74\u65cb\u8f6c";
+    QUICK_STITCH_ROTATION_B "B\u8f74\u65cb\u8f6c";
+}
